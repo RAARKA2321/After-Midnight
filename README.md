@@ -10,11 +10,8 @@
 
 В [Releases](https://github.com/RAARKA2321/After-Midnight/releases) публикуются манифест `after-midnight-release.json`, файлы сборки и сведения об авторах.
 
-Текущий выпуск: [1.9.5.2](https://github.com/RAARKA2321/After-Midnight/releases/tag/v1.9.5.2). Скачайте [лаунчер 0.2.5](https://github.com/RAARKA2321/After-Midnight/releases/download/v1.9.5.2/AfterMidnight-Launcher-0.2.5-maintenance-win-x64.zip). Исходный ZIP больше не требуется. 120 из 124 файлов автоматически загружаются из официальных источников или GitHub; для чистой установки четыре файла нужно предоставить отдельно:
+Текущий выпуск: [1.9.5.2](https://github.com/RAARKA2321/After-Midnight/releases/tag/v1.9.5.2). Скачайте [лаунчер 0.2.6.1](https://github.com/RAARKA2321/After-Midnight/releases/download/v1.9.5.2/AfterMidnight-Launcher-0.2.6.1-win-x64.zip). Исходный ZIP больше не требуется. **123 из 124 файлов** автоматически загружаются из официальных источников и GitHub. Для чистой установки необходимо предоставить отдельно только `JennySP-forge-1.20.1-2.7.4.jar` (если отсутствует в установленной сборке). 
 
-- `JennySP-forge-1.20.1-2.7.4.jar`
-- `srtg-1.0.2-1.20.1-forge.jar`
-- `Cyber_Armorer-1.1.5_for114.zip`
-- `EMX-Arms-1.1.5.zip`
+Три дополнительные версии (SRTG, Cyber Armorer, EMX-Arms) опубликованы в том же выпуске с [атрибуцией](https://github.com/RAARKA2321/After-Midnight/releases/download/v1.9.5.2/Additional-mod-credits-corrected.txt) и [исходным патчем SRTG](https://github.com/RAARKA2321/After-Midnight/releases/download/v1.9.5.2/SRTG-1.0.2-AfterMidnight-source-patch.zip). Состав игровых файлов не изменён.
 
 Последующие обновления загружают только изменившиеся файлы. [Выпуск 1.9.5.1](https://github.com/RAARKA2321/After-Midnight/releases/tag/v1.9.5.1) сохранён для совместимости. Сторонние моды распространяются только в соответствии с условиями их авторов. Пользовательские миры, аккаунты, настройки учётных записей и журналы не публикуются.
