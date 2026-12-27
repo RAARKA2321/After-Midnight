@@ -8,4 +8,13 @@
 
 ## Выпуски сборки
 
-В [Releases](https://github.com/RAARKA2321/After-Midnight/releases) публикуются совместимый архив сборки и `after-midnight-release.json`. [Базовый выпуск 1.9.5.1](https://github.com/RAARKA2321/After-Midnight/releases/tag/v1.9.5.1) опубликован. Используйте [лаунчер 0.2.4](https://github.com/RAARKA2321/After-Midnight/releases/download/v1.9.5.1/AfterMidnight-Launcher-0.2.4-win-x64.zip). Для первой установки требуется исходный ZIP 1.9.5.1 или точные локальные файлы базовой сборки; последующие обновления загружают только изменившиеся моды. Сторонние моды распространяются только в соответствии с условиями их авторов. Пользовательские миры, аккаунты, настройки учётных записей и журналы не публикуются.
+В [Releases](https://github.com/RAARKA2321/After-Midnight/releases) публикуются манифест `after-midnight-release.json`, файлы сборки и сведения об авторах.
+
+Текущий выпуск: [1.9.5.2](https://github.com/RAARKA2321/After-Midnight/releases/tag/v1.9.5.2). Скачайте [лаунчер 0.2.5](https://github.com/RAARKA2321/After-Midnight/releases/download/v1.9.5.2/AfterMidnight-Launcher-0.2.5-maintenance-win-x64.zip). Исходный ZIP больше не требуется. 120 из 124 файлов автоматически загружаются из официальных источников или GitHub; для чистой установки четыре файла нужно предоставить отдельно:
+
+- `JennySP-forge-1.20.1-2.7.4.jar`
+- `srtg-1.0.2-1.20.1-forge.jar`
+- `Cyber_Armorer-1.1.5_for114.zip`
+- `EMX-Arms-1.1.5.zip`
+
+Последующие обновления загружают только изменившиеся файлы. [Выпуск 1.9.5.1](https://github.com/RAARKA2321/After-Midnight/releases/tag/v1.9.5.1) сохранён для совместимости. Сторонние моды распространяются только в соответствии с условиями их авторов. Пользовательские миры, аккаунты, настройки учётных записей и журналы не публикуются.
